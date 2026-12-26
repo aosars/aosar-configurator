@@ -1,0 +1,29 @@
+AOSAR Configurator licensing
+============================
+
+* Core library and CLI
+  For files marked MPL-2.0 OR LicenseRef-AOSAR-Commercial in src/, choose
+  LICENSES/MPL-2.0.txt or a separate written commercial agreement covering
+  the file and use. See LICENSES/LicenseRef-AOSAR-Commercial.txt.
+  Commercial use under the MPL requires no separate purchase.
+* Project documentation, examples, tests and build files
+  Unless marked otherwise, these project-owned materials, including test
+  fixtures, are licensed under LICENSES/Apache-2.0.txt.
+* Other materials
+  Third-party materials retain their own terms. No additional trademark
+  rights or rights in standards, customer inputs or Classic are granted.
+  Check any output fragments separately. Running the tool alone does not
+  determine the license of a report or generated file.
+
+AOSAR Configurator 许可说明
+===========================
+
+* 核心库与命令行工具
+  src/ 中标有 MPL-2.0 OR LicenseRef-AOSAR-Commercial 的文件可选择按
+  LICENSES/MPL-2.0.txt 使用，或按另行签署且覆盖该文件与用途的书面商业协议
+  使用，见 LICENSES/LicenseRef-AOSAR-Commercial.txt。按 MPL 合规商用无需另行购买。
+* 项目文档、样例、测试及构建文件
+  除另有标注外，这些自有材料（含测试数据）采用 LICENSES/Apache-2.0.txt。
+* 其他材料
+  第三方材料保留各自条款。本许可不额外授予商标、标准材料、客户输入或 Classic
+  的相关权利。输出所含片段须单独核对，仅运行工具不决定报告或生成文件的许可。
